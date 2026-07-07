@@ -1,0 +1,106 @@
+{
+  "heading": "G6_Tree diagram and fundamental principle of counting",
+  "topics": [
+    {
+      "heading": "Tree diagram and fundamental principle of counting",
+      "questions": [
+
+  {
+    "questionNo": 1,
+    "question": "Choose the correct tree diagram if this spinner is spinned twice.",
+    "options": [
+      { "image": "./assests/images/option/2.png" },
+      { "image": "./assests/images/option/3.png" }
+    ],
+    "answer": 1,
+    "image":"./assests/images/question/1.png"
+  },
+  {
+    "questionNo": 2,
+    "question": "Select the correct diagram tree diagram for flipping a fair coin and rolling a standard die.",
+    "options": [
+      { "image": "./assests/images/option/4.png" },
+      { "image": "./assests/images/option/5.png" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "Which of the following is the correct tree diagram for finding the outcomes if the given two spinners are spinned once?",
+    "options": [
+      { "image": "./assests/images/option/7.png" },
+      { "image": "./assests/images/option/8.png" }
+    ],
+    "answer": 1,
+    "image":"./assests/images/question/6.png"
+  },
+  {
+    "questionNo": 4,
+    "question": ["The missing value in the below tree diagram for flipping a fair coin twice is ______.<br><img  width = '30%' src = './assests/images/question/9.png' >"],
+    "input": [""],
+    "answer": ["T"]
+  },
+  {
+    "questionNo": 5,
+    "question": ["Below is the tree diagram for listing outcomes when three spinners are spun together:<br>Spinner 1: Red, Blue<br>Spinner 2: Red, Blue, Yellow<br>Spinner 3: Red, Blue, Yellow<br>Write the missing outcome in its sample space.<br> <img  width = '30%' src = './assests/images/question/10.png' > <br> ______"],
+    "input": [""],
+    "answer": ["RBB"]
+  },
+  {
+    "questionNo": 6,
+    "question": ["A 4-sided die is rolled, and then a spinner with 2 equal sections (Red and Blue) is spun. Write the sample space.<br> ______ ,______ ,______ ,______ ,______ ,______ ,______ ,______"],
+    "input": ["","","","","","","",""],
+    "unorderedIndices":[0,1,2,3,4,5,6,7],
+    "answer": ["1R", "1B", "2R", "2B", "3R", "3B", "4R", "4B"]
+  },
+  {
+    "questionNo": 7,
+    "question": ["Emma is picking an outfit. She has 3 shirts (blue, white, black) and 4 pants (jeans, khakis, leggings, shorts). How many different outfit combinations can she make?<br>______"],
+    "input": [""],
+    "answer": ["12"]
+  },
+  {
+    "questionNo": 8,
+    "question": ["A coin is tossed twice, and then a spinner with 2 equal sections (green and orange) is spun. How many outcomes are in the sample space?<br>______"],
+    "input": [""],
+    "answer": ["8"]
+  },
+  {
+    "questionNo": 9,
+    "question": ["A bag contains 3 marbles: Red (R), Blue (B), and Yellow (Y). One marble is picked, and then a 6-sided die is rolled. How many total outcomes are there?<br>______"],
+    "input": [""],
+    "answer": ["18"]
+  },
+  {
+    "questionNo": 10,
+    "question": ["A coin is tossed, then a 3-sided spinner (numbered 1, 2, 3) is spun, then another coin is tossed. Write the sample space.<br>______ ,______ ,______ ,______ ,______ ,______ ,______ ,______ ,______ ,______ ,______ ,______  "],
+    "input": ["","","","","","","","","","","",""],
+     "unorderedIndices":[0,1,2,3,4,5,6,7,8,9,10,11],
+    "answer": ["H1H", "H1T", "H2H", "H2T", "H3H", "H3T", "T1H", "T1T", "T2H", "T2T", "T3H", "T3T"]
+  },
+  {
+    "questionNo": 11,
+    "question": ["A spinner has 3 colours (Red, Blue, Green). Then a fair coin is tossed, and a 4-sided die is rolled.<br>How many outcomes are in the sample space?<br> ______"],
+    "input": [""],
+    "answer": ["24"]
+  },
+  {
+    "questionNo": 12,
+    "question": ["A bag contains 2 marbles: Yellow (Y) and Green (G).<br>You pick one marble, then spin a spinner with 2 equal sections labelled A and B.<br>Write the sample space.<br>______,______,______,______" ],
+    "input": ["","","",""],
+    "unorderedIndices":[0,1,2,3],
+    "answer": ["YA", "YB", "GA", "GB"]
+  },
+  {
+    "questionNo": 13,
+    "question": ["At an ice cream shop, you can choose 1 cone (Cone, Cup), 1 flavour (Chocolate, Vanilla, Strawberry), and 1 topping (Sprinkles, Nuts).<br>How many different ice cream combinations are possible?<br>______"],
+    "input": [""],
+    "answer": ["12"]
+  }
+
+
+]
+
+    }
+  ]
+}
